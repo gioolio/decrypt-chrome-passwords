@@ -1,0 +1,22 @@
+# Outputs
+*.csv
+
+# SQLite temp copies
+*.db
+Loginvault*.db
+l_*.db
+_t*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Reference material (do not commit raw registry hives / profiles)
+SYSTEM
+SECURITY
+Local State
+Login Data
+config/
+Protect/
